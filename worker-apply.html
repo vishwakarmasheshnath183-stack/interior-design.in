@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Worker Signup – Sheshnath Interior Studio</title>
+<link rel="stylesheet" href="worker.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Interior<span>Studio</span></h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="active" href="worker-apply.html">Join as Worker</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="main-form-section">
+<div class="form-container">
+    <h2>Worker Signup</h2>
+    <form id="signupForm">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <input type="text" name="address" placeholder="Address" required>
+        <select name="skill" required>
+            <option value="">Select Skill</option>
+            <option>Carpenter</option>
+            <option>Electrician</option>
+            <option>Painter</option>
+            <option>Plumber</option>
+        </select>
+        <input type="text" name="experience" placeholder="Experience (Years)" required>
+        <input type="password" name="password" placeholder="Set Password" required>
+        <textarea name="details" placeholder="Write details..." required></textarea>
+
+        <button type="submit">Sign Up</button>
+    </form>
+    <p id="signupResult" class="form-result"></p>
+    <p class="form-result">Already registered? <a href="worker-login.html">Login here</a></p>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 Interior Studio | Designed By Sheshnath</p>
+</footer>
+
+<!-- Firebase scripts -->
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
+

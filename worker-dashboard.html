@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Worker Dashboard – Sheshnath Interior Studio</title>
+<link rel="stylesheet" href="worker.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="dashboard-header">
+    <h2>Worker Dashboard</h2>
+    <button id="logoutBtn">Logout</button>
+</header>
+
+<section class="dashboard-main">
+    <div class="worker-info">
+        <p><strong>Name:</strong> <span id="workerName"></span></p>
+        <p><strong>Email:</strong> <span id="workerEmail"></span></p>
+        <p><strong>Phone:</strong> <span id="workerPhone"></span></p>
+        <p><strong>Address:</strong> <span id="workerAddress"></span></p>
+        <p><strong>Skill:</strong> <span id="workerSkill"></span></p>
+        <p><strong>Experience:</strong> <span id="workerExperience"></span></p>
+        <p><strong>Details:</strong> <span id="workerDetails"></span></p>
+    </div>
+    <p class="dashboard-note">Welcome to your dashboard! You can now view your profile information.</p>
+</section>
+
+<footer>
+    <p>© 2026 Interior Studio | Designed By Sheshnath</p>
+</footer>
+
+<script src="worker.js"></script>
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
+

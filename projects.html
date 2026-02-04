@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects – Interior Design Studio</title>
+    <link rel="stylesheet" href="projects.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Interior<span>Studio</span></h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="worker-apply.html">Join as Worker</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="project-hero">
+    <h1>Our Completed Projects</h1>
+    <p>Premium interior designs crafted with creativity, luxury, and functionality.</p>
+</section>
+
+<!-- FEATURED SLIDER -->
+<section class="featured-slider">
+    <h2>Featured Recent Projects</h2>
+
+    <div class="slider-container">
+        <div class="slide">
+            <img src="images/m.m.a.1.jpg">
+            <h3>Modern Mumbai Apartment</h3>
+        </div>
+        <div class="slide">
+            <img src="images/pune-bunglow.1.jpg">
+            <h3>Luxury Bungalow – Pune</h3>
+        </div>
+        <div class="slide">
+            <img src="images/delhi-office.1.jpg">
+            <h3>Office Interior – Delhi</h3>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT DETAILS SECTION -->
+<section class="project-details">
+    <h2>Why Clients Love Our Work</h2>
+    <div class="details-grid">
+        <div class="detail-card">
+            <h3>✔ Custom Design</h3>
+            <p>Every project is tailor-made to match lifestyle, taste, and functionality.</p>
+        </div>
+        <div class="detail-card">
+            <h3>✔ Luxury Finishes</h3>
+            <p>We use premium materials, textures & modern design principles.</p>
+        </div>
+        <div class="detail-card">
+            <h3>✔ Smart Space Planning</h3>
+            <p>We maximize space using ergonomic layouts & modern concepts.</p>
+        </div>
+        <div class="detail-card">
+            <h3>✔ On-Time Delivery</h3>
+            <p>We complete projects within deadlines with professional execution.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BEFORE AFTER SECTION -->
+<section class="before-after">
+    <h2>Before & After Transformations</h2>
+
+    <div class="ba-grid">
+        <div class="ba-card">
+            <img src="images/living-room-t.1.jpg" class="before">
+            <p>Living Room Transformation</p>
+        </div>
+
+        <div class="ba-card">
+            <img src="images/bedroom-makeover.jpg" class="before">
+           
+            <p>Bedroom Makeover</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT GALLERY -->
+<section class="gallery">
+    <h2>Our Design Gallery</h2>
+
+    <div class="gallery-grid">
+        <div class="project" onclick="openLightbox('images/p1.jpg')">
+            <img src="images/modern-living.2.jpeg" alt="Project 1">
+            <div class="overlay">
+                <h3>Modern Living Room</h3>
+            </div>
+        </div>
+
+        <div class="project" onclick="openLightbox('images/p2.jpg')">
+            <img src="images/luxury-bedroom.3.webp" alt="Project 2">
+            <div class="overlay">
+                <h3>Luxury Bedroom</h3>
+            </div>
+        </div>
+
+        <div class="project" onclick="openLightbox('images/p3.jpg')">
+            <img src="images/modular kitchen setup.webp" alt="Project 3">
+            <div class="overlay">
+                <h3>Modular Kitchen</h3>
+            </div>
+        </div>
+
+        <div class="project" onclick="openLightbox('images/p4.jpg')">
+            <img src="images/office-nterior.2.png">
+            <div class="overlay"><h3>Office Interior</h3></div>
+        </div>
+
+        <div class="project" onclick="openLightbox('images/p5.jpg')">
+            <img src="images/bunglow-hall.jpg">
+            <div class="overlay"><h3>Bungalow Hall</h3></div>
+        </div>
+
+        <div class="project" onclick="openLightbox('images/p6.jpg')">
+            <img src="images/kids-room.jpg">
+            <div class="overlay"><h3>Kids Room</h3></div>
+        </div>
+        <div class="project" onclick="openLightbox('images/p6.jpg')">
+            <img src="images/canteen-kitchen.jpg">
+            <div class="overlay"><h3>canteen kitchen</h3></div>
+        </div>
+        <div class="project" onclick="openLightbox('images/p6.jpg')">
+            <img src="images/safety-door.jpg">
+            <div class="overlay"><h3>safety door</h3></div>
+        </div>
+    </div>
+</section>
+
+<!-- LOCATIONS SECTION -->
+<section class="locations">
+    <h2>We Work Across These Locations</h2>
+
+    <div class="location-grid">
+        <div class="loc-card">Mumbai</div>
+        <div class="loc-card">Thane</div>
+        <div class="loc-card">Navi Mumbai</div>
+        <div class="loc-card">Pune</div>
+        <div class="loc-card">Delhi NCR</div>
+        <div class="loc-card">Bangalore</div>
+    </div>
+</section>
+
+<!-- CLIENT REVIEWS -->
+<section class="reviews">
+    <h2>Client Testimonials</h2>
+
+    <div class="review-grid">
+        <div class="review-card">
+            <p>"Amazing work quality! My home looks luxurious and modern."</p>
+            <h4>– Neha Sharma</h4>
+        </div>
+
+        <div class="review-card">
+            <p>"They delivered the project on time with excellent finishing."</p>
+            <h4>– Ramesh Patil</h4>
+        </div>
+
+        <div class="review-card">
+            <p>"Very professional service and beautiful designs. Highly recommended."</p>
+            <h4>– Aditya Verma</h4>
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<!-- REQUIREMENT FORM -->
+<section class="req-form">
+    <h2>Tell Us About Your Project</h2>
+    <p>We respond within 30 minutes.</p>
+
+   <form id="reqForm" action="https://api.web3forms.com/submit" method="POST">
+
+    <!-- REQUIRED Web3Forms Hidden Fields -->
+    <input type="hidden" name="access_key" value="b069fa66-d31d-42e2-a4e0-3de574a50c13">
+    <input type="hidden" name="from_name" value="Sheshnath Interior Design – Project Form">
+    <input type="hidden" name="subject" value="New Project Requirement Submission">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="project_type" required>
+        <option value="">Choose Project Type</option>
+        <option>Home Interior</option>
+        <option>Flat Interior</option>
+        <option>Bungalow Interior</option>
+        <option>Office Interior</option>
+    </select>
+
+    <textarea name="message" placeholder="Describe Your Requirements" required></textarea>
+
+    <button type="submit" id="submitBtn">Submit Requirements</button>
+</form>
+</section>
+
+<!-- SUCCESS POPUP -->
+<div id="successPopup" class="popup">
+    <div class="popup-box">
+        <h3>✔ Submitted Successfully!</h3>
+        <p>Your project details were sent. We'll contact you soon.</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<!-- ERROR POPUP -->
+<div id="errorPopup" class="popup">
+    <div class="popup-box">
+        <h3>❌ Submission Failed</h3>
+        <p>Please check your internet or try again.</p>
+        <button onclick="closeError()">OK</button>
+    </div>
+</div>
+
+
+<!-- CALL & WHATSAPP -->
+<a href="tel:+919819070276" class="call-btn">📞</a>
+<a href="https://wa.me/9819070276" class="whatsapp-btn" target="_blank">💬</a>
+
+</body>
+</html>
+
+
+
+
+
+

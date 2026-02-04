@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact – Interior Design Studio</title>
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Interior<span>Studio</span></h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+           <li><a  href="worker-apply.html">Join as Worker</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <div class="overlay"></div>
+    <h1>Contact Us</h1>
+    <p>Let’s build something beautiful together.</p>
+</section>
+
+<!-- CONTACT + MAP -->
+<section class="contact-info">
+
+    <div class="left">
+        <h2>Get in Touch</h2>
+
+        <p><strong>Phone:</strong> +91 9819070276</p>
+        <p><strong>Email:</strong> vishwakarmasheshnath183@gmail.com</p>
+        <p><strong>Location:</strong> Mumbai, Pune, Ratnagiri, Mahad, Dapoli – India</p>
+
+        <button class="consult-btn" onclick="openConsultation()">Book Free Consultation</button>
+
+        <!-- CONTACT FORM -->
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+            <!-- REQUIRED HIDDEN FIELDS -->
+            <input type="hidden" name="access_key" value="b069fa66-d31d-42e2-a4e0-3de574a50c13">
+            <input type="hidden" name="from_name" value="Sheshnath Interior Contact Form">
+            <input type="hidden" name="subject" value="New Contact Form Message">
+
+        
+        </form>
+    </div>
+
+    <div class="right">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609446397!2d72.74109877313866!3d19.08252231000501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63f59c5a63b%3A0xead9d1debb57130f!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1706544000000"
+            width="100%" height="330" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+</section>
+
+
+
+<!-- SERVICE LOCATIONS SECTION -->
+<section class="locations">
+    <h2>Our Service Locations</h2>
+    <p>We proudly provide interior design services in these major regions.</p>
+
+    <div class="location-cards">
+        <div class="card">Mumbai</div>
+        <div class="card">Pune</div>
+        <div class="card">Ratnagiri</div>
+        <div class="card">Mahad</div>
+        <div class="card">Dapoli</div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <h2>Our Recent Work</h2>
+
+    <div class="gallery-box">
+        <img src="https://source.unsplash.com/600x400/?interior,livingroom" alt="">
+        <img src="https://source.unsplash.com/600x400/?interior,bedroom" alt="">
+        <img src="https://source.unsplash.com/600x400/?interior,kitchen" alt="">
+        <img src="https://source.unsplash.com/600x400/?interior,office" alt="">
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <div class="why-box">
+        <div class="why-item">
+            <h3>🌟 8+ Years Experience</h3>
+            <p>We deliver timeless interior designs with premium quality material.</p>
+        </div>
+
+        <div class="why-item">
+            <h3>🛋 Modern Designs</h3>
+            <p>We create functional, aesthetic, and modern spaces for every home.</p>
+        </div>
+
+        <div class="why-item">
+            <h3>📐 3D Planning</h3>
+            <p>We provide realistic 3D designs so you can visualize before execution.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="main-form">
+    <h2>Send Us a Message</h2>
+
+    <form action="https://api.web3forms.com/submit" method="POST" class="form-box">
+        <!-- Required Web3Forms Access Key -->
+        <input type="hidden" name="access_key" value="b069fa66-d31d-42e2-a4e0-3de574a50c13">
+
+        <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="form-row">
+            <input type="text" name="phone" placeholder="Phone Number" required>
+        </div>
+
+        <textarea name="message" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="send-btn">Send Message</button>
+    </form>
+
+    <p id="result" style="margin-top:10px; color:#00a884; font-weight:600;"></p>
+</section>
+
+
+
+<!-- CONSULTATION POPUP -->
+<div id="consultPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closeConsultation()">&times;</span>
+        <h2>Book Free Consultation</h2>
+
+        <form id="consultForm">
+
+            <input type="text" placeholder="Your Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Project Type</option>
+                <option>Home Interior</option>
+                <option>Flat Interior</option>
+                <option>Bungalow Interior</option>
+                <option>Office Interior</option>
+            </select>
+
+            <textarea placeholder="Tell us about your project" required></textarea>
+
+            <button type="submit" class="send-btn">Submit</button>
+        </form>
+    </div>
+</div>
+
+<a href="tel:+919082464979" class="call-btn">📞</a>
+<a href="https://wa.me/9082464979" class="whatsapp-btn">💬</a>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2024 Interior Studio | Designed By Sheshnath</p>
+</footer>
+  <script src="contact.js"></script>
+
+<script>
+function openConsultation() {
+    document.getElementById("consultPopup").classList.add("open");
+}
+function closeConsultation() {
+    document.getElementById("consultPopup").classList.remove("open");
+}
+</script>
+
+</body>
+</html>
+
+
+
+

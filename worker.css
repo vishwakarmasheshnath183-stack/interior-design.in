@@ -1,0 +1,151 @@
+/* === General Styles === */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* === Navbar === */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0077cc;
+    padding: 15px 30px;
+}
+
+.navbar .logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar .nav-links li a.active {
+    border-bottom: 2px solid #fff;
+}
+
+/* === Form Sections === */
+.main-form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.form-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    color: #0077cc;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.form-container textarea {
+    height: 80px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: #0077cc;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.form-container button:hover {
+    background: #005fa3;
+}
+
+.form-result {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* === Dashboard === */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0077cc;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+.dashboard-header button {
+    background: #fff;
+    color: #0077cc;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dashboard-header button:hover {
+    background: #f2f2f2;
+}
+
+.dashboard-main {
+    padding: 30px;
+}
+
+.worker-info {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+
+.worker-info p {
+    margin: 8px 0;
+}
+
+.dashboard-note {
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* === Footer === */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0077cc;
+    color: #fff;
+}
+
+
